@@ -83,8 +83,8 @@ export default function Home(props) {
   }, [refreshData])
   return (
     <main>
-      <h1>Manage Your Appointments / Dates very easy</h1>
-      <p>This powerful web applicaiton helps you to manage your dates very easy.</p>
+      <h1>Manage Your Task</h1>
+      <p>This powerful web applicaiton helps you to manage your task very easy.</p>
       <div className="add-btn row items-center content-center">
         <div className="btn add" onClick={() => openModal("new-modal")}>+</div>
       </div>
@@ -131,9 +131,9 @@ export default function Home(props) {
           </div>
 
           <div>
-            <label htmlFor="LevelOfImportance_f">Level Of Importance</label> <br />
+            <label htmlFor="LevelOfImportance_f">Priority Level</label> <br />
             <select name="LevelOfImportance" id="LevelOfImportance_f" defaultValue={8} onChange={filterApp}>
-              <option value={8} disabled>Level Of Importance</option>
+              <option value={8} disabled>Priority</option>
               <option value={9} >Reset</option>
               <option value={5}>Very High</option>
               <option value={4}>High</option>
@@ -147,13 +147,13 @@ export default function Home(props) {
       </section>
 
       <div className="row underline hdr">
-        <div className="column id">#</div>
-        <div className="column title">Title</div>
+        <div className="column id">No</div>
+        <div className="column title">Task Name</div>
         <div className="column description">Description</div>
-        <div className="column importance">Importance</div>
+        <div className="column importance">Priority</div>
         <div className="column date">Date</div>
         <div className="column time">Time</div>
-        <div className="column addr">Adress</div>
+        <div className="column addr">Work?Home</div>
         <div className="column edit">Edit</div>
         <div className="column delete">Delete</div>
       </div>

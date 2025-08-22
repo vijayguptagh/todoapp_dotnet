@@ -43,10 +43,10 @@ export default function New(props){
 
     return (
         <div className="modal-container">
-            <div className="modal-title">New Appointment</div>
+            <div className="modal-title">New Task</div>
 
             <div className="mt-15">
-                <label htmlFor="Title_n">Title</label> <br/>
+                <label htmlFor="Title_n">Task Name</label> <br/>
                 <input type="text" className="mt-5" id="Title_n" maxLength={150} name="title" onChange={newApp}/>
                 <span className="ms-10">{titleLength} / 150</span>
             </div>
@@ -59,13 +59,13 @@ export default function New(props){
 
             <div className="row mt-25">
                 <div>
-                    <label htmlFor="Address_n">Address</label>
+                    <label htmlFor="Address_n">Work/Home</label>
                     <input type="text" id="Address_n" name="address" onChange={newApp} maxLength={100} />
-                    <span className=' ms-10'>{addrLength} / 100</span>
+                    <span style={{ display: "none" }} className=' ms-10'>{addrLength} / 100</span>
                 </div>
 
                 <div className="ms-10">
-                    <label htmlFor="LevelOfImportance_n">Importance</label>
+                    <label htmlFor="LevelOfImportance_n">Priority</label>
                     <select name="levelOfImportance" id="LevelOfImportance_n" onChange={newApp} defaultValue={2}>
                         <option value={5}>Very High</option>
                         <option value={4}>High</option>
